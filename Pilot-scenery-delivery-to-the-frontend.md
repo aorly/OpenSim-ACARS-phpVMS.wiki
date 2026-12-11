@@ -1,6 +1,6 @@
 # Pilot scenery delivery to the frontend
 
-Status: proposed implementation plan, 11 December 2026. Documentation only; no new upload, map endpoint, sharing permission or frontend feature is enabled by this document.
+Updated 11 December 2026. The private inventory library and React profile adapter are implemented and deployed on JetsGo. Geometry upload/map delivery and the remaining scan-hardening/filtering work are still proposals. No scenery files or geometry are uploaded by this integration.
 
 ## Default phpVMS first
 
@@ -119,6 +119,6 @@ React is a separate consumer of the same module services and authorization rules
 - Keep simulator/filter state across list/map switching; cancel stale fetches and clear owner-scoped caches on logout/account switch. No desktop API key in browser storage.
 - Validate equivalent owner isolation, empty/stale/error states, responsive layouts and themes separately. React rollout must not change the default menu or replace working Blade pages.
 
-## Next implementation task
+## Remaining implementation tasks
 
-Implement Batch 1 on a stock phpVMS test host using the existing inventory: sync hardening, reusable module service, complete Blade library, navigation entry and documented optional partials. Finish default-host acceptance before starting the React adapter. No new scenery binaries, geometry upload or AIRAC redistribution in that batch. Before Batch 2, inspect current ACARS extraction formats and agree on supported source adapters and payload fixtures.
+The reusable service, paginated Blade library, module frontend menu registration, owner-only profile link and React My scenery tab are now implemented. Complete clean-stock-host/theme acceptance, scan conflict/partial-scan hardening and optional flight-finder/dispatch/briefing badges next. Existing sync semantics are unchanged. The React adapter was deployed alongside the classic JetsGo integration at the owner’s request. No new scenery binaries, geometry upload or AIRAC redistribution in that batch. Before Batch 2, inspect current ACARS extraction formats and agree on supported source adapters and payload fixtures.
